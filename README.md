@@ -7,10 +7,14 @@ versiones:
 | Versión | Carpeta | Estado |
 |---|---|---|
 | Referencia secuencial (Python) | `referencia/` | ✅ correcta |
-| Python + multiprocessing | `python_mp/` | ⏳ pendiente |
-| C con OpenMP | `c/openmp/` | ⏳ pendiente |
-| MPI en C | `c/mpi/` | ⏳ pendiente |
-| CUDA (Google Colab) | `cuda/` | ⏳ pendiente |
+| C secuencial (núcleo común) | `c/common/` | ✅ verificada |
+| Python + multiprocessing | `python_mp/` | ✅ verificada |
+| C con OpenMP | `c/openmp/` | ✅ verificada |
+| MPI en C | `c/mpi/` | ✅ verificada |
+| CUDA (Google Colab, T4) | `cuda/` | ✅ verificada, compute-sanitizer sin errores |
+
+- Informe final: `informe/informe.md` (exportar con `bash tools/exportar_informe.sh`).
+- Demostración en vivo: `DEMO.md` y `bash demo.sh <archivo>`.
 
 ## Estructura
 
@@ -19,13 +23,14 @@ Barnes-Hut/
   README.md            este archivo
   data/                generadores y distribuciones
   referencia/          suma directa y octree de referencia (Python puro)
-  tools/               verificar.py, medir.sh, graficas.py
+  tools/               verificar.py, comparar.py, diagnostico.py, exportar_informe.sh
+  demo.sh, DEMO.md     script y guía de la demostración en vivo
   python_mp/           versión multiprocessing
   c/common/            núcleo C compartido: io, morton, arbol, recorrido
   c/openmp/            versión OpenMP
   c/mpi/               versión MPI
   cuda/                notebook de Colab
-  informe/             borrador y figuras
+  informe/             informe final (informe.md) y secciones detalladas
   resultados/          CSV de mediciones (los grandes no se suben)
 ```
 
