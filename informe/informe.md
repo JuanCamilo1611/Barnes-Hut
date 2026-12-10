@@ -3,7 +3,7 @@ title: "Simulación de N cuerpos con Barnes-Hut en cuatro modelos de paralelismo
 author:
   - "Juan Camilo Botero Melchor y Manuel Carmona"
   - "Programación Concurrente y Distribuida, 2026-02, Universidad de Caldas"
-date: "1 de diciembre de 2026"
+date: "11 de diciembre de 2026"
 lang: es
 ---
 
