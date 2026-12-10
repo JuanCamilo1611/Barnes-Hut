@@ -28,3 +28,6 @@ c/openmp/prueba_arbol_omp
 
 # informe exportado
 informe/salida/
+
+# registros de demo.sh
+resultados/demo_*.log
